@@ -1,0 +1,11 @@
+cd Desktop/GNN/Robust_GraphCompression/Flash
+
+conda activate tranfor_python3_9
+
+###########
+Condensation
+
+python main.py --target_size_frac 0.03 --dataset cora --nepochs 100 --L 35 --k 12 
+
+python main.py --target_size_frac 0.03 --dataset citeseer --nepochs 100 --L 35 --k 12
+
